@@ -1,0 +1,29 @@
+[
+  {
+    "id": "sample-01-funding-rate",
+    "mp4": "sample-01-funding-rate.mp4",
+    "caption": "资金费率",
+    "group": "trading",
+    "status": "pass",
+    "retries": 0,
+    "task_id": null
+  },
+  {
+    "id": "sample-02-broker-fee",
+    "mp4": "sample-02-broker-fee.mp4",
+    "caption": "居间费",
+    "group": "ai",
+    "status": "pass",
+    "retries": 0,
+    "task_id": null
+  },
+  {
+    "id": "sample-03-staking",
+    "mp4": "sample-03-staking.mp4",
+    "caption": "质押",
+    "group": "web3",
+    "status": "pass",
+    "retries": 0,
+    "task_id": null
+  }
+]

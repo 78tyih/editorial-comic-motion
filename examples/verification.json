@@ -1,0 +1,41 @@
+[
+  {
+    "id": "sample-01-funding-rate",
+    "mp4": "sample-01-funding-rate.mp4",
+    "gif": "sample-01-funding-rate.gif",
+    "frames": 90,
+    "loop_extension": false,
+    "width": 720,
+    "height": 405,
+    "duration_sec": 6.0,
+    "min_luma": 250.16,
+    "status": "pass",
+    "errors": []
+  },
+  {
+    "id": "sample-02-broker-fee",
+    "mp4": "sample-02-broker-fee.mp4",
+    "gif": "sample-02-broker-fee.gif",
+    "frames": 90,
+    "loop_extension": false,
+    "width": 720,
+    "height": 405,
+    "duration_sec": 6.0,
+    "min_luma": 244.95,
+    "status": "pass",
+    "errors": []
+  },
+  {
+    "id": "sample-03-staking",
+    "mp4": "sample-03-staking.mp4",
+    "gif": "sample-03-staking.gif",
+    "frames": 90,
+    "loop_extension": false,
+    "width": 720,
+    "height": 405,
+    "duration_sec": 6.0,
+    "min_luma": 240.75,
+    "status": "pass",
+    "errors": []
+  }
+]
